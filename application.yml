@@ -1,0 +1,11 @@
+spring:
+  profiles:
+    active: prod #默认为开发环境
+
+logging:
+  level:
+    root: info #日志配置DEBUG,INFO,WARN,ERROR
+    com.neu.his: debug
+  path: /opt/his/log #配置日志文件路径
+  file: his_log.log #配置日志生成名称
+
